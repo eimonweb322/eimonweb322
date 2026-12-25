@@ -1,7 +1,9 @@
 <div align="center">
 
 <!-- Animated Waving Gradient Banner (Dark Teal -> Deep Blue -> Crimson) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071318,35:0F766E,70:1E3A8A,100:E11D48&height=200&section=header&text=MD%20EIMON&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20PHP%20%26%20MySQL%20Specialist&descAlignY=62&descSize=18&descColor=E2E8F0" width="100%" alt="MD Eimon Banner" />
+<div align="center">
+  <img src="banner.png" width="100%" alt="MD Eimon Banner" />
+</div>
 
 <!-- Dynamic Typing Text -->
 <a href="https://github.com/eimonweb322">
