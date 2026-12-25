@@ -1,106 +1,183 @@
-<div align="center">
+&#x20;\<!-- THEME: ocean -->
 
-<!-- Animated Waving Gradient Banner (Dark Teal -> Deep Blue -> Crimson) -->
-<div align="center">
-  <img src="banner.png" width="100%" alt="MD Eimon Banner" />
-</div>
+\<div align="center">
 
-<!-- Dynamic Typing Text -->
-<a href="https://github.com/eimonweb322">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=680&lines=Welcome+to+My+Coding+Universe+%F0%9F%9A%80;Building+Universal+Manager+v5+%26+JOBFILL;IsDB-BISEW+Round-73+Web+Dev+Trainee;Turning+Ideas+Into+Scalable+Web+Apps+%F0%9F%92%BB" alt="Typing SVG" />
-</a>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=240&color=0:14B8A6,45:2563EB,75:7C3AED,100\:E11D48&text=MD%20EIMON&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20WEB%20DEVELOPER&descAlignY=58&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&height=240\&color=0:14B8A6,45:2563EB,75:7C3AED,100\:E11D48\&text=MD%20EIMON\&fontSize=68\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL%20STACK%20WEB%20DEVELOPER\&descAlignY=58\&animation=twinkling)" width="100%" />
 
-<br/>
+\<a href="[https://github.com/eimonweb322](https://github.com/eimonweb322)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=700&color=14B8A6&center=true&vCenter=true&width=750&lines=Welcome+To+My+Coding+Universe+%F0%9F%9A%80;PHP+%7C+MySQL+%7C+JavaScript+Developer;Building+Universal+Manager+v5;Developing+JOBFILL+Chrome+Extension;Code+Create+Innovate+Repeat+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=22\&duration=2200\&pause=700\&color=14B8A6\&center=true\&vCenter=true\&width=750\&lines=Welcome+To+My+Coding+Universe+%F0%9F%9A%80;PHP+%7C+MySQL+%7C+JavaScript+Developer;Building+Universal+Manager+v5;Developing+JOBFILL+Chrome+Extension;Code+Create+Innovate+Repeat+%E2%9C%A8)" /> \</a>
 
-<!-- Live Badges Row -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=eimonweb322&label=PROFILE%20VIEWS&color=E11D48&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/eimonweb322?label=FOLLOWERS&color=0F766E&style=for-the-badge&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/LOCATION-GAZIPUR%2C%20BD-1E3A8A?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
-</p>
+\<br/>\<br/>
 
-<!-- Social & Action Buttons -->
-<p>
-  <a href="https://github.com/eimonweb322?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20Projects-0F766E?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.facebook.com/eimondeveloper">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="mailto:emonekj322@gmail.com">
-    <img src="https://img.shields.io/badge/Hire%20Me-E11D48?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+\<img src="[https://komarev.com/ghpvc/?username=eimonweb322&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge](https://komarev.com/ghpvc/?username=eimonweb322\&label=PROFILE+VIEWS\&color=7C3AED\&style=for-the-badge)" /> \<img src="[https://img.shields.io/github/followers/eimonweb322?label=FOLLOWERS&color=14B8A6&style=for-the-badge&logo=github](https://img.shields.io/github/followers/eimonweb322?label=FOLLOWERS\&color=14B8A6\&style=for-the-badge\&logo=github)" /> \<img src="[https://img.shields.io/badge/STATUS-CODING-E11D48?style=for-the-badge&logo=visualstudiocode](https://img.shields.io/badge/STATUS-CODING-E11D48?style=for-the-badge\&logo=visualstudiocode)" />
 
-</div>
+\<br/>\<br/>
+
+\<a href="[https://github.com/eimonweb322?tab=repositories](https://github.com/eimonweb322?tab=repositories)">\<img src="[https://img.shields.io/badge/EXPLORE_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_PROJECTS-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
+\<a href="[https://www.facebook.com/eimondeveloper](https://www.facebook.com/eimondeveloper)">\<img src="[https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)"/>\</a>
+\<a href="mailto\:emonekj322\@gmail.com">\<img src="[https://img.shields.io/badge/HIRE_ME-E11D48?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/HIRE_ME-E11D48?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
+
+\</div>
 
 ---
 
-### 🧑‍💻 About Me
-> *"Code is like humor. When you have to explain it, it’s bad."*
+## 👨‍💻 ABOUT ME
 
-* 🔭 **Currently Building:** **Universal Manager v5** (Multi-store PHP/MySQL system) & **JOBFILL** (Chrome Extension)
-* 🌱 **Training:** Web Application Development with PHP & Frameworks (**IsDB-BISEW Round-73**)
-* ⚡ **Core Focus:** Clean UI, Secure Backend, Role-Based Access Control (RBAC), Relational Databases
-* 📫 **Direct Contact:** `emonekj322@gmail.com`
+\<img align="right" width="190" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)"/>
 
----
+Hi, I'm **MD Eimon** — a passionate Web Developer from Bangladesh.
 
-### 🛠️ Tech Stack & Tools (Colorful Icons)
+- 🔭 Building **Universal Manager v5**
+- 🧩 Developing **JOBFILL Chrome Extension**
+- 🌱 Learning PHP & Frameworks
+- 🎓 IsDB-BISEW Round-73 Web Development Trainee
+- ⚡ Interested in Modern UI/UX & Secure Backend
+- 💡 Turning creative ideas into useful applications
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=php,mysql,js,html,css,bootstrap,git,github,vscode,figma&theme=dark" alt="Tech Stack Icons" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/PHP%20OOP-0F766E?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL%20Triggers%20%26%20Views-1E3A8A?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript%20ES6-F59E0B?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Chrome%20Extensions-E11D48?style=flat-square&logo=googlechrome&logoColor=white" />
-  <img src="https://img.shields.io/badge/XAMPP-EA580C?style=flat-square&logo=xampp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Responsive%20UI-5B21B6?style=flat-square&logo=bootstrap&logoColor=white" />
-</div>
+\<br clear="right"/>
 
 ---
 
-### 🏆 Featured Projects Showcase
+## 🛠️ TECHNOLOGY STACK
 
-| Project | Description | Tech Stack | Status |
-| :--- | :--- | :--- | :---: |
-| **🏪 Universal Manager v5** | Multi-store management with web installer, RBAC, inventory & low-stock alerts | `PHP` `MySQL` `Bootstrap` | ![Active](https://img.shields.io/badge/Status-Building-0F766E?style=flat-square) |
-| **🧩 JOBFILL (jobfill-teletalk bd)** | Auto-fill Bangladeshi job portals, photo/signature resizer & CV generator | `JS` `Extension API` `PHP` | ![Active](https://img.shields.io/badge/Status-Active-E11D48?style=flat-square) |
-| **⌚ VELOCE-VISION** | Modern responsive watch & sunglasses e-commerce prototype | `HTML5` `CSS3` `Bootstrap` | ![Done](https://img.shields.io/badge/Status-Completed-1E3A8A?style=flat-square) |
-| **👜 AAROH** | Stylish fashion & leather goods storefront layout | `HTML5` `CSS3` `Flexbox` | ![Done](https://img.shields.io/badge/Status-Completed-5B21B6?style=flat-square) |
+\<div align="center">
 
-<details>
-  <summary><b>✨ Click to see what I'm exploring next</b></summary>
-  <br/>
-  <ul>
-    <li><b>DealerCart:</b> B2B wholesale & reseller ordering portal</li>
-    <li><b>Eye Foundation HMS:</b> Hospital management system modules (vision charts, lens orders & surgery)</li>
-    <li><b>Dynamic Developer Portfolio:</b> Full-stack showcase with admin panel & WhatsApp integration</li>
-  </ul>
-</details>
+### FRONTEND
 
----
+\<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,bootstrap\&theme=dark)" />
 
-### ⚡ Live GitHub Activity (Auto-Updated)
-<!-- ACTIVITY:START -->
-- Ready for automated updates via GitHub Actions.
-<!-- ACTIVITY:END -->
+### BACKEND & DATABASE
+
+\<img src="[https://skillicons.dev/icons?i=php,mysql&theme=dark](https://skillicons.dev/icons?i=php,mysql\&theme=dark)" />
+
+### DEVELOPMENT TOOLS
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,wordpress&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,wordpress\&theme=dark)" />
+
+\<br/>
+
+\<img src="[https://img.shields.io/badge/PHP_OOP-14B8A6?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP_OOP-14B8A6?style=flat-square\&logo=php\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MYSQL-2563EB?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MYSQL-2563EB?style=flat-square\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/JAVASCRIPT-F59E0B?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JAVASCRIPT-F59E0B?style=flat-square\&logo=javascript\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/BOOTSTRAP-7C3AED?style=flat-square&logo=bootstrap&logoColor=white](https://img.shields.io/badge/BOOTSTRAP-7C3AED?style=flat-square\&logo=bootstrap\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/XAMPP-E11D48?style=flat-square&logo=xampp&logoColor=white](https://img.shields.io/badge/XAMPP-E11D48?style=flat-square\&logo=xampp\&logoColor=white)"/>
+
+\</div>
 
 ---
 
-### 📊 Animated Contribution Snake
-<!-- GitHub Actions দিয়ে সাপ অ্যানিমেশন চালু করতে নিচের ধাপটি দেখুন -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/eimonweb322/eimonweb322/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
-</div>
+## 🚀 FEATURED PROJECTS
+
+\<div align="center">
+
+\<a href="[https://github.com/eimonweb322](https://github.com/eimonweb322)"> \<img src="[https://img.shields.io/badge/🏪\_UNIVERSAL_MANAGER_v5-14B8A6?style=for-the-badge](https://img.shields.io/badge/🏪_UNIVERSAL_MANAGER_v5-14B8A6?style=for-the-badge)"/> \</a>
+
+**Multi-Store Management System**
+
+`PHP` `MySQL` `Bootstrap` `JavaScript`
+
+POS Billing • Barcode Generation • Inventory • RBAC • Low Stock Alerts
+
+\<br/>
+
+\<a href="[https://github.com/eimonweb322](https://github.com/eimonweb322)"> \<img src="[https://img.shields.io/badge/🧩\_JOBFILL-E11D48?style=for-the-badge](https://img.shields.io/badge/🧩_JOBFILL-E11D48?style=for-the-badge)"/> \</a>
+
+**Bangladeshi Job Application Automation**
+
+`JavaScript` `Chrome Extension API` `PHP`
+
+Auto Fill • Photo Resizer • Signature Resizer • CV Generator
+
+\<br/>
+
+\<a href="[https://github.com/eimonweb322](https://github.com/eimonweb322)">
+\<img src="[https://img.shields.io/badge/⌚\_VELOCE--VISION-2563EB?style=for-the-badge](https://img.shields.io/badge/⌚_VELOCE--VISION-2563EB?style=for-the-badge)"/>
+\</a>
+
+**Modern Watch & Sunglasses E-Commerce**
+
+`HTML5` `CSS3` `Bootstrap`
+
+\<br/>
+
+\<a href="[https://github.com/eimonweb322](https://github.com/eimonweb322)">
+\<img src="[https://img.shields.io/badge/👜\_AAROH-7C3AED?style=for-the-badge](https://img.shields.io/badge/👜_AAROH-7C3AED?style=for-the-badge)"/>
+\</a>
+
+**Fashion & Leather Goods Storefront**
+
+`HTML5` `CSS3` `Flexbox`
+
+\</div>
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,50:1E3A8A,100:0F766E&height=120&section=footer&text=Thanks%20for%20visiting!%20%F0%9F%9A%80&fontSize=18&fontColor=ffffff&fontAlignY=70" width="100%" alt="Footer Banner" />
-</div>
+## 📊 GITHUB ANALYTICS
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=eimonweb322&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14B8A6&icon_color=E11D48&text_color=FFFFFF&ring_color=7C3AED](https://github-readme-stats.vercel.app/api?username=eimonweb322\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=14B8A6\&icon_color=E11D48\&text_color=FFFFFF\&ring_color=7C3AED)"/>
+
+\<img width="49%" src="[https://streak-stats.demolab.com?user=eimonweb322&hide_border=true&background=0D1117&ring=7C3AED&fire=E11D48&currStreakLabel=14B8A6&sideLabels=FFFFFF&dates=AAAAAA](https://streak-stats.demolab.com?user=eimonweb322\&hide_border=true\&background=0D1117\&ring=7C3AED\&fire=E11D48\&currStreakLabel=14B8A6\&sideLabels=FFFFFF\&dates=AAAAAA)"/>
+
+\<br/>\<br/>
+
+\<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=eimonweb322&layout=compact&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=eimonweb322\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=14B8A6\&text_color=FFFFFF)"/>
+
+\</div>
+
+---
+
+## 📈 CONTRIBUTION ACTIVITY
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=eimonweb322&bg_color=0D1117&color=14B8A6&line=7C3AED&point=E11D48&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=eimonweb322\&bg_color=0D1117\&color=14B8A6\&line=7C3AED\&point=E11D48\&area=true\&hide_border=true)" width="100%"/>
+
+\</div>
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
+
+\<div align="center">
+
+\<picture>
+\<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/eimonweb322/eimonweb322/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/eimonweb322/eimonweb322/output/github-contribution-grid-snake-dark.svg)"/>
+\<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/eimonweb322/eimonweb322/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/eimonweb322/eimonweb322/output/github-contribution-grid-snake.svg)"/>
+\<img src="[https://raw.githubusercontent.com/eimonweb322/eimonweb322/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/eimonweb322/eimonweb322/output/github-contribution-grid-snake-dark.svg)" width="100%"/>
+\</picture>
+
+\</div>
+
+---
+
+## 🎯 CURRENTLY EXPLORING
+
+\<details>
+\<summary>\<b>✨ CLICK TO EXPLORE MY FUTURE PROJECTS\</b>\</summary>
+
+\<br/>
+
+- 🏢 DealerCart — B2B Wholesale Ordering Portal
+- 🏥 Eye Foundation HMS — Hospital Management System
+- 🌐 Dynamic Developer Portfolio
+- 🔐 Advanced PHP Security & RBAC
+- ⚡ Modern JavaScript Applications
+
+\</details>
+
+---
+
+## 📬 CONNECT WITH ME
+
+\<div align="center">
+
+\<a href="[https://github.com/eimonweb322](https://github.com/eimonweb322)">\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
+\<a href="[https://www.facebook.com/eimondeveloper](https://www.facebook.com/eimondeveloper)">\<img src="[https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)"/>\</a>
+\<a href="mailto\:emonekj322\@gmail.com">\<img src="[https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
+
+\<br/>\<br/>
+
+**"CODE. CREATE. INNOVATE. REPEAT."** 🚀
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:14B8A6,40:2563EB,70:7C3AED,100\:E11D48&text=THANKS%20FOR%20VISITING!&fontSize=24&fontColor=FFFFFF&fontAlignY=65&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&height=150\&section=footer\&color=0:14B8A6,40:2563EB,70:7C3AED,100\:E11D48\&text=THANKS%20FOR%20VISITING!\&fontSize=24\&fontColor=FFFFFF\&fontAlignY=65\&animation=twinkling)" width="100%"/>
+
+\</div>
