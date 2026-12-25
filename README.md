@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:00F5FF,20:2563EB,40:9333EA,60:EC4899,80:F97316,100:22C55E&text=MD%20EIMON&fontSize=80&fontColor=FFFFFF&stroke=00F5FF&strokeWidth=1&desc=FULL%20STACK%20WEB%20DEVELOPER&descSize=22&descAlignY=68&animation=fadeIn" width="100%" alt="MD Eimon Banner" />
+<img src="./header.svg" width="100%" alt="MD Eimon, Full Stack Web Developer" />
 
 <a href="https://github.com/eimonweb322">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=700&color=EC4899&center=true&vCenter=true&width=850&lines=Welcome+To+My+Coding+Universe+%F0%9F%9A%80;PHP+%7C+MySQL+%7C+JavaScript+Developer;Building+Universal+Manager+v5;Developing+JOBFILL+Chrome+Extension;Turning+Ideas+Into+Amazing+Applications;Code+%E2%80%A2+Create+%E2%80%A2+Innovate" alt="Typing SVG" />
@@ -30,20 +30,7 @@
 
 I'm a passionate Web Developer from Bangladesh. I love creating modern, responsive and powerful web applications.
 
-```php
-<?php
-
-$eimon = [
-    'role'           => 'Full Stack Web Developer',
-    'building'       => 'Universal Manager v5',
-    'developing'     => 'JOBFILL Chrome Extension',
-    'learning'       => 'PHP & Frameworks',
-    'training'       => 'IsDB-BISEW Round-73',
-    'specialization' => ['PHP', 'MySQL', 'JavaScript', 'Bootstrap'],
-    'interests'      => ['Secure Backend', 'RBAC', 'Database Management'],
-    'location'       => 'Gazipur, Bangladesh',
-];
-```
+<img width="100%" src="./about.svg" alt="MD Eimon: Full Stack Web Developer from Gazipur, Bangladesh. Building Universal Manager v5, developing JOBFILL Chrome Extension, learning PHP and Frameworks, training at IsDB-BISEW Round-73. PHP, MySQL, JavaScript, Bootstrap. Interests: Secure Backend, RBAC, Database Management." />
 
 📫 **Email:** [emonekj322@gmail.com](mailto:emonekj322@gmail.com)
 
@@ -139,14 +126,14 @@ Stylish Fashion & Leather Goods Storefront.
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=eimonweb322&bg_color=0D1117&color=00F5FF&line=EC4899&point=FFFFFF&area=true&area_color=9333EA&hide_border=true" alt="Activity Graph" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eimonweb322&theme=radical" alt="Contribution Graph" />
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:9333EA,100:F472B6&text=CONTRIBUTION%20SNAKE&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Snake Header" />
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/eimonweb322/eimonweb322/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+  <img width="100%" src="./snake.svg" alt="Snake Animation" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:F97316,100:EC4899&text=UPCOMING%20PROJECTS&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Upcoming Projects" />
