@@ -1,0 +1,139 @@
+
+name: 🎨 GitHub Profile Theme Switcher
+
+on:
+  workflow_dispatch:
+    inputs:
+      theme:
+        description: "Choose your profile color theme"
+        required: true
+        type: choice
+        default: ocean
+        options:
+          - ocean
+          - neon
+          - sunset
+          - emerald
+          - violet
+          - crimson
+
+permissions:
+  contents: write
+
+jobs:
+  change-theme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Apply Selected Theme
+        env:
+          SELECTED_THEME: ${{ inputs.theme }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          themes = {
+              "ocean": {
+                  "primary": "14B8A6",
+                  "secondary": "7C3AED",
+                  "accent": "E11D48",
+                  "blue": "2563EB"
+              },
+              "neon": {
+                  "primary": "22D3EE",
+                  "secondary": "A855F7",
+                  "accent": "F472B6",
+                  "blue": "3B82F6"
+              },
+              "sunset": {
+                  "primary": "F97316",
+                  "secondary": "E11D48",
+                  "accent": "FACC15",
+                  "blue": "9333EA"
+              },
+              "emerald": {
+                  "primary": "10B981",
+                  "secondary": "059669",
+                  "accent": "06B6D4",
+                  "blue": "84CC16"
+              },
+              "violet": {
+                  "primary": "A78BFA",
+                  "secondary": "6D28D9",
+                  "accent": "EC4899",
+                  "blue": "818CF8"
+              },
+              "crimson": {
+                  "primary": "F43F5E",
+                  "secondary": "BE123C",
+                  "accent": "F59E0B",
+                  "blue": "7C2D12"
+              }
+          }
+
+          path = Path("README.md")
+          content = path.read_text(encoding="utf-8")
+
+          new_name = os.environ["SELECTED_THEME"].lower()
+
+          if new_name not in themes:
+              raise ValueError("Invalid theme selected")
+
+          match = re.search(
+              r"<!-- THEME: (\w+) -->",
+              content
+          )
+
+          if not match:
+              raise ValueError("Theme marker not found")
+
+          old_name = match.group(1)
+
+          if old_name not in themes:
+              raise ValueError("Current theme is unknown")
+
+          old_colors = themes[old_name]
+          new_colors = themes[new_name]
+
+          replacements = {
+              old_colors[key]: new_colors[key]
+              for key in old_colors
+          }
+
+          pattern = re.compile(
+              "|".join(
+                  re.escape(color)
+                  for color in replacements
+              ),
+              re.IGNORECASE
+          )
+
+          content = pattern.sub(
+              lambda match: replacements[match.group(0).upper()],
+              content
+          )
+
+          content = re.sub(
+              r"<!-- THEME: \w+ -->",
+              f"<!-- THEME: {new_name} -->",
+              content,
+              count=1
+          )
+
+          path.write_text(content, encoding="utf-8")
+
+          print(f"Theme successfully changed to: {new_name}")
+          PY
+
+      - name: Commit Theme Changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "🎨 Change profile theme"
+          git push
