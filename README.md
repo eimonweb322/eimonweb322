@@ -1,88 +1,78 @@
-<!-- THEME: neon -->
+<!-- MD EIMON | NEON RAINBOW THEME v2 -->
 
-![MD EIMON](https://capsule-render.vercel.app/api?type=waving&height=260&color=0:22D3EE,30:3B82F6,65:A855F7,100:F472B6&text=MD%20EIMON&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20WEB%20DEVELOPER&descSize=20&descAlignY=58&animation=twinkling)
+<div align="center">
 
-<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:00F5FF,20:2563EB,40:9333EA,60:EC4899,80:F97316,100:22C55E&text=MD%20EIMON&fontSize=80&fontColor=FFFFFF&stroke=00F5FF&strokeWidth=1&desc=FULL%20STACK%20WEB%20DEVELOPER&descSize=22&descAlignY=68&animation=fadeIn" width="100%" alt="MD Eimon Banner" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2000&pause=700&color=22D3EE&center=true&vCenter=true&width=800&lines=Welcome+To+My+Coding+Universe;PHP+MySQL+JavaScript+Developer;Building+Universal+Manager+v5;Developing+JOBFILL+Chrome+Extension;Code+Create+Innovate+Repeat)](https://github.com/eimonweb322)
+<a href="https://github.com/eimonweb322">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=700&color=EC4899&center=true&vCenter=true&width=850&lines=Welcome+To+My+Coding+Universe+%F0%9F%9A%80;PHP+%7C+MySQL+%7C+JavaScript+Developer;Building+Universal+Manager+v5;Developing+JOBFILL+Chrome+Extension;Turning+Ideas+Into+Amazing+Applications;Code+%E2%80%A2+Create+%E2%80%A2+Innovate" alt="Typing SVG" />
+</a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=eimonweb322&label=PROFILE+VIEWS&color=22D3EE&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/eimonweb322?label=FOLLOWERS&color=A855F7&style=for-the-badge&logo=github)
-![GitHub Stars](https://img.shields.io/github/stars/eimonweb322?label=TOTAL+STARS&color=F472B6&style=for-the-badge)
+<br/><br/>
 
-[![Explore Projects](https://img.shields.io/badge/EXPLORE_PROJECTS-3B82F6?style=for-the-badge&logo=github)](https://github.com/eimonweb322?tab=repositories)
-[![Facebook](https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook)](https://www.facebook.com/eimondeveloper)
-[![Hire Me](https://img.shields.io/badge/HIRE_ME-F472B6?style=for-the-badge&logo=gmail)](mailto:emonekj322@gmail.com)
+<img src="https://komarev.com/ghpvc/?username=eimonweb322&label=PROFILE+VIEWS&color=00F5FF&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/eimonweb322?label=FOLLOWERS&color=A855F7&style=for-the-badge&logo=github" alt="Followers" />
+<img src="https://img.shields.io/github/stars/eimonweb322?label=TOTAL+STARS&color=F472B6&style=for-the-badge&logo=github" alt="Total Stars" />
 
-</p>
+<br/><br/>
 
----
+<a href="https://github.com/eimonweb322?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" /></a>
+<a href="https://www.facebook.com/eimondeveloper"><img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="mailto:emonekj322@gmail.com"><img src="https://img.shields.io/badge/HIRE_ME-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire Me" /></a>
 
-# 👨‍💻 ABOUT ME
+</div>
 
-### Hello! I'm MD Eimon 👋
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:00F5FF,25:9333EA,50:EC4899,75:F97316,100:22C55E" width="100%" alt="" />
 
-I'm a passionate Web Developer who loves building modern, creative and useful web applications.
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:00F5FF,100:9333EA&text=ABOUT%20ME&fontSize=26&fontColor=FFFFFF&animation=twinkling" width="100%" alt="About Me" />
 
-- 🔭 **Currently Building:** Universal Manager v5
-- 🧩 **Developing:** JOBFILL Chrome Extension
-- 🌱 **Learning:** PHP & Frameworks
-- 🎓 **Training:** IsDB-BISEW Round-73 Web Application Development
-- ⚡ **Core Focus:** PHP, MySQL, JavaScript & Bootstrap
-- 🔐 **Interests:** Secure Backend, RBAC & Database Management
-- 🌍 **Location:** Gazipur, Bangladesh
-- 📫 **Email:** emonekj322@gmail.com
+### 👨‍💻 Hello, I'm MD Eimon!
 
-> "Code is like humor. When you have to explain it, it's bad."
+I'm a passionate Web Developer from Bangladesh. I love creating modern, responsive and powerful web applications.
 
----
+```php
+<?php
 
-# 🌈 MY TECHNOLOGY UNIVERSE
+$eimon = [
+    'role'           => 'Full Stack Web Developer',
+    'building'       => 'Universal Manager v5',
+    'developing'     => 'JOBFILL Chrome Extension',
+    'learning'       => 'PHP & Frameworks',
+    'training'       => 'IsDB-BISEW Round-73',
+    'specialization' => ['PHP', 'MySQL', 'JavaScript', 'Bootstrap'],
+    'interests'      => ['Secure Backend', 'RBAC', 'Database Management'],
+    'location'       => 'Gazipur, Bangladesh',
+];
+```
 
-<p align="center">
+📫 **Email:** [emonekj322@gmail.com](mailto:emonekj322@gmail.com)
 
-### 💎 FRONTEND DEVELOPMENT
+> 💬 "Code is like humor. When you have to explain it, it's bad."
 
-![Frontend](https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark)
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:9333EA,100:EC4899&text=TECH%20STACK%20%26%20TOOLS&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Tech Stack" />
 
-### ⚙️ BACKEND & DATABASE
+<div align="center">
 
-![Backend](https://skillicons.dev/icons?i=php,mysql&theme=dark)
+| 💎 Frontend | ⚙️ Backend | 🛠️ Tools |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark&perline=4" alt="Frontend Stack" /> | <img src="https://skillicons.dev/icons?i=php,mysql&theme=dark" alt="Backend Stack" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,wordpress&theme=dark&perline=5" alt="Tools Stack" /> |
 
-### 🛠️ DEVELOPMENT TOOLS
+</div>
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,wordpress&theme=dark)
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:EC4899,100:F97316&text=PREMIUM%20PROJECT%20SHOWCASE&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Project Showcase" />
 
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### MY TECHNICAL SKILLS
-
-![PHP OOP](https://img.shields.io/badge/PHP_OOP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript_ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Chrome](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
-
----
-
-# 🚀 PREMIUM PROJECT SHOWCASE
-
-<p align="center">
-
-![Projects](https://img.shields.io/badge/MY_CREATIVE_WORK-22D3EE?style=for-the-badge&logo=github&logoColor=black)
-
-</p>
-
-## 🏪 Universal Manager v5
-
-![Universal Manager](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-22D3EE?style=for-the-badge)
+### 🏪 01. Universal Manager v5
+<img src="https://img.shields.io/badge/PROJECT-IN_DEVELOPMENT-00F5FF?style=for-the-badge" alt="In Development" />
 
 **Multi-Store Business Management System**
 
 - 🧾 POS Billing & Sales Management
 - 🏷️ Automatic Product Barcode Generation
-- 📦 Inventory & Stock Management
+- 📦 Inventory Management
 - 📷 Barcode Scanner Billing
 - 🔐 Role-Based Access Control
 - ⚠️ Low Stock Notifications
@@ -90,17 +80,15 @@ I'm a passionate Web Developer who loves building modern, creative and useful we
 
 `PHP` `MySQL` `JavaScript` `Bootstrap`
 
-[![Explore Repository](https://img.shields.io/badge/EXPLORE_PROJECTS-22D3EE?style=for-the-badge&logo=github)](https://github.com/eimonweb322?tab=repositories)
+</td>
+<td width="50%" valign="top">
 
----
+### 🧩 02. JOBFILL
+<img src="https://img.shields.io/badge/PROJECT-ACTIVE-A855F7?style=for-the-badge" alt="Active" />
 
-## 🧩 JOBFILL
+**Job Application Automation**
 
-![JOBFILL](https://img.shields.io/badge/STATUS-ACTIVE-A855F7?style=for-the-badge)
-
-**Bangladeshi Job Application Automation**
-
-- ⚡ Job Application Auto Fill
+- ⚡ Auto Fill Job Application Forms
 - 📸 Photo Resizer
 - ✍️ Signature Resizer
 - 📄 CV Generator
@@ -108,115 +96,76 @@ I'm a passionate Web Developer who loves building modern, creative and useful we
 
 `JavaScript` `Chrome Extension API` `PHP`
 
-[![Explore Repository](https://img.shields.io/badge/EXPLORE_PROJECTS-A855F7?style=for-the-badge&logo=github)](https://github.com/eimonweb322?tab=repositories)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
-
-## ⌚ VELOCE-VISION
-
-![VELOCE](https://img.shields.io/badge/STATUS-COMPLETED-3B82F6?style=for-the-badge)
+### ⌚ 03. Veloce-Vision
+<img src="https://img.shields.io/badge/PROJECT-COMPLETED-3B82F6?style=for-the-badge" alt="Completed" />
 
 Modern Watch & Sunglasses E-Commerce Prototype.
 
 `HTML5` `CSS3` `Bootstrap`
 
-[Explore Projects](https://github.com/eimonweb322?tab=repositories)
+[🔗 Explore Projects](https://github.com/eimonweb322?tab=repositories)
 
----
+</td>
+<td width="50%" valign="top">
 
-## 👜 AAROH
-
-![AAROH](https://img.shields.io/badge/STATUS-COMPLETED-F472B6?style=for-the-badge)
+### 👜 04. AAROH
+<img src="https://img.shields.io/badge/PROJECT-COMPLETED-F472B6?style=for-the-badge" alt="Completed" />
 
 Stylish Fashion & Leather Goods Storefront.
 
 `HTML5` `CSS3` `Flexbox`
 
-[Explore Projects](https://github.com/eimonweb322?tab=repositories)
+[🔗 Explore Projects](https://github.com/eimonweb322?tab=repositories)
 
----
+</td>
+</tr>
+</table>
 
-# 📊 LIVE GITHUB STATISTICS
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:22C55E,100:00F5FF&text=LIVE%20GITHUB%20ANALYTICS&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="GitHub Analytics" />
 
-<p align="center">
+<div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eimonweb322&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=F472B6&text_color=FFFFFF&rank_icon=github)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=eimonweb322&hide_border=true&background=0D1117&ring=A855F7&fire=F472B6&currStreakLabel=22D3EE&sideLabels=FFFFFF&dates=AAAAAA)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eimonweb322&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=FFFFFF)
-
-</p>
-
----
-
-# 📈 NEON CONTRIBUTION ACTIVITY
-
-<p align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=eimonweb322&bg_color=0D1117&color=22D3EE&line=A855F7&point=F472B6&area=true&hide_border=true&custom_title=MY%20CODING%20ACTIVITY)
-
-</p>
-
----
-
-# 🐍 ANIMATED CONTRIBUTION SNAKE
-
-<p align="center">
-
-![Contribution Snake](https://raw.githubusercontent.com/eimonweb322/eimonweb322/output/github-contribution-grid-snake-dark.svg)
-
-</p>
-
----
-
-# 🎯 WHAT'S COMING NEXT?
-
-<details>
-<summary><b>✨ Explore My Upcoming Projects</b></summary>
+<img src="https://streak-stats.demolab.com?user=eimonweb322&theme=radical&hide_border=true" alt="GitHub Streak" />
 
 <br/>
 
-- 🏢 **DealerCart:** B2B Wholesale & Reseller Ordering Portal
-- 🏥 **Eye Foundation HMS:** Hospital Management System
-- 🌐 **Dynamic Developer Portfolio:** Full-Stack Portfolio with Admin Panel
-- 🔐 **Advanced PHP Security:** Secure Authentication & RBAC
-- ⚡ **Modern Web Applications:** Interactive JavaScript Projects
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eimonweb322&theme=radical" alt="GitHub Stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eimonweb322&theme=radical" alt="Top Languages" />
 
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=eimonweb322&bg_color=0D1117&color=00F5FF&line=EC4899&point=FFFFFF&area=true&area_color=9333EA&hide_border=true" alt="Activity Graph" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:9333EA,100:F472B6&text=CONTRIBUTION%20SNAKE&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Snake Header" />
+
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/eimonweb322/eimonweb322/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:F97316,100:EC4899&text=UPCOMING%20PROJECTS&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Upcoming Projects" />
+
+<details>
+  <summary><b>✨ Explore What I'm Building Next</b></summary>
+  <br/>
+  <ul>
+    <li>🏢 <b>DealerCart:</b> B2B Wholesale & Reseller Ordering Portal</li>
+    <li>🏥 <b>Eye Foundation HMS:</b> Hospital Management System</li>
+    <li>🌐 <b>Developer Portfolio:</b> Full-Stack Portfolio with Admin Panel</li>
+    <!-- Baki project gulo ekhane add korun -->
+  </ul>
 </details>
 
----
+<div align="center">
 
-# 🏆 MY DEVELOPER GOALS
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=900&color=22C55E&center=true&vCenter=true&width=600&lines=Thanks+For+Visiting+My+Profile+%F0%9F%99%8F;Let's+Build+Something+Amazing+Together+%E2%9C%A8" alt="Thank You" />
 
-- 💻 Build scalable web applications
-- 🚀 Develop professional PHP & MySQL systems
-- 🔐 Improve application security
-- 🎨 Create beautiful responsive interfaces
-- 🌍 Contribute to the developer community
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=160&color=0:22C55E,25:F97316,50:EC4899,75:9333EA,100:00F5FF&animation=twinkling" width="100%" alt="Footer" />
 
----
-
-# 📬 CONNECT WITH ME
-
-<p align="center">
-
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eimonweb322)
-
-[![Facebook](https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/eimondeveloper)
-
-[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emonekj322@gmail.com)
-
-</p>
-
----
-
-<p align="center">
-
-### 💜 CODE • CREATE • INNOVATE • REPEAT
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=170&section=footer&color=0:22D3EE,35:3B82F6,70:A855F7,100:F472B6&text=THANKS%20FOR%20VISITING!&fontSize=27&fontColor=FFFFFF&fontAlignY=65&animation=twinkling)
-
-**Made with 💜 by MD Eimon**
-
-</p>
+</div>
