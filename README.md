@@ -37,7 +37,7 @@ I'm a passionate Web Developer from Bangladesh. I love creating modern, responsi
 
 > 💬 "Code is like humor. When you have to explain it, it's bad."
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:9333EA,100:EC4899&text=TECH%20STACK%20%26%20TOOLS&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Tech Stack" />
+<img src="./tech-title.svg" width="100%" alt="Tech Stack and Tools" />
 
 <div align="center">
 
