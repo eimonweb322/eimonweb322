@@ -11,9 +11,9 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=eimonweb322&label=PROFILE+VIEWS&color=00F5FF&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/eimonweb322?label=FOLLOWERS&color=A855F7&style=for-the-badge&logo=github" alt="Followers" />
-<img src="https://img.shields.io/github/stars/eimonweb322?label=TOTAL+STARS&color=F472B6&style=for-the-badge&logo=github" alt="Total Stars" />
+<img src="https://komarev.com/ghpvc/?username=eimonweb322&label=PROFILE+VIEWS&color=00F5FF&style=for-the-badge&labelColor=1E1B4B" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/eimonweb322?label=FOLLOWERS&color=A855F7&style=for-the-badge&labelColor=1E1B4B&logo=github" alt="Followers" />
+<img src="https://img.shields.io/github/stars/eimonweb322?label=TOTAL+STARS&color=F472B6&style=for-the-badge&labelColor=1E1B4B&logo=github" alt="Total Stars" />
 
 <br/><br/>
 
@@ -25,7 +25,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:00F5FF,25:9333EA,50:EC4899,75:F97316,100:22C55E" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:00F5FF,100:9333EA&text=ABOUT%20ME&fontSize=26&fontColor=FFFFFF&animation=twinkling" width="100%" alt="About Me" />
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:0F172A,50:1D4ED8,100:06B6D4&text=ABOUT%20ME&fontSize=26&fontColor=FFFFFF&animation=twinkling" width="100%" alt="About Me" />
 
 ### 👨‍💻 Hello, I'm MD Eimon!
 
@@ -47,7 +47,7 @@ I'm a passionate Web Developer from Bangladesh. I love creating modern, responsi
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:EC4899,100:F97316&text=PREMIUM%20PROJECT%20SHOWCASE&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Project Showcase" />
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:4A044E,50:DB2777,100:F97316&text=PREMIUM%20PROJECT%20SHOWCASE&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Project Showcase" />
 
 <table>
 <tr>
@@ -114,30 +114,30 @@ Stylish Fashion & Leather Goods Storefront.
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:22C55E,100:00F5FF&text=LIVE%20GITHUB%20ANALYTICS&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="GitHub Analytics" />
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:022C22,50:059669,100:22D3EE&text=LIVE%20GITHUB%20ANALYTICS&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="GitHub Analytics" />
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=eimonweb322&theme=radical&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=eimonweb322&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 <br/>
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eimonweb322&theme=radical" alt="GitHub Stats" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eimonweb322&theme=radical" alt="Top Languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eimonweb322&theme=tokyonight" alt="GitHub Stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eimonweb322&theme=tokyonight" alt="Top Languages" />
 
 <br/>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eimonweb322&theme=radical" alt="Contribution Graph" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eimonweb322&theme=tokyonight" alt="Contribution Graph" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:9333EA,100:F472B6&text=CONTRIBUTION%20SNAKE&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Snake Header" />
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:1E1B4B,50:7C3AED,100:F472B6&text=CONTRIBUTION%20SNAKE&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Snake Header" />
 
 <div align="center">
   <img width="100%" src="./snake.svg" alt="Snake Animation" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:F97316,100:EC4899&text=UPCOMING%20PROJECTS&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Upcoming Projects" />
+<img src="https://capsule-render.vercel.app/api?type=soft&height=60&color=0:450A0A,50:EA580C,100:FACC15&text=UPCOMING%20PROJECTS&fontSize=24&fontColor=FFFFFF&animation=twinkling" width="100%" alt="Upcoming Projects" />
 
 <details>
   <summary><b>✨ Explore What I'm Building Next</b></summary>
